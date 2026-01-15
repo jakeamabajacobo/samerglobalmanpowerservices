@@ -1,0 +1,15 @@
+Release/obj.target/bufferutil/src/bufferutil.o: ../src/bufferutil.cc \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/v8.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/v8-version.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/v8config.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/node.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/node_version.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/node_buffer.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/node_object_wrap.h \
+  ../node_modules/nan/nan.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/uv.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/uv-errno.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/uv-version.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/uv-unix.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/uv-threadpool.h \
+  /Users/perpetual_wave_alpha/.node-gyp/5.3.0/include/node/uv-darwin.h
